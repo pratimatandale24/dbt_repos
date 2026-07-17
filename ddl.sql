@@ -1,0 +1,1 @@
+use schema dbt_practice.public;
